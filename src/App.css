@@ -1,0 +1,147 @@
+.wrapper {
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.heading {
+  text-align: center;
+  font-size: 36px;
+  font-weight: bold;
+  color: #3b82f6;
+}
+
+.subheading {
+  text-align: center;
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+.theme-card {
+  border-radius: 16px;
+  padding: 25px;
+  background: var(--card);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.toggle {
+  width: 60px;
+  height: 30px;
+  background: #d1d5db;
+  border-radius: 50px;
+  padding: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.toggle-circle {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.toggle-circle.dark {
+  transform: translateX(28px);
+  background: #6366f1;
+  color: white;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.info-box {
+  padding: 15px;
+  border-radius: 10px;
+  background: var(--box);
+}
+
+.info-box span {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.info-box h4 {
+  margin-top: 5px;
+  color: #3b82f6;
+}
+
+.actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+.primary {
+  background: #3b82f6;
+  color: white;
+}
+
+.secondary {
+  background: #e5e7eb;
+}
+
+/* DEMO */
+.demo-title {
+  margin-top: 40px;
+  font-size: 22px;
+}
+
+.demo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.demo-card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* THEMES */
+:root {
+  --bg: #f1f5f9;
+  --text: #0f172a;
+  --card: #ffffff;
+  --box: #f8fafc;
+}
+
+[data-theme="dark"] {
+  --bg: #020617;
+  --text: #e2e8f0;
+  --card: #0f172a;
+  --box: #1e293b;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+  transition: all 0.3s ease;
+}
