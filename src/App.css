@@ -103,7 +103,6 @@ button {
   background: #e5e7eb;
 }
 
-/* DEMO */
 .demo-title {
   margin-top: 40px;
   font-size: 22px;
@@ -123,7 +122,6 @@ button {
   box-shadow: 0 10px 25px rgba(0,0,0,0.1);
 }
 
-/* THEMES */
 :root {
   --bg: #f1f5f9;
   --text: #0f172a;
